@@ -1,0 +1,143 @@
+# Configuración del Equation Solver v2.1
+
+# Configuración de gráficas
+plotting:
+  # Tamaño de la figura (ancho, alto) en pulgadas
+  figsize:
+    width: 10
+    height: 6
+
+  # Número de puntos para graficar
+  num_points: 1000
+
+  # Rango de expansión alrededor de las soluciones
+  range_padding: 5
+
+  # DPI para la resolución de las imágenes
+  dpi: 100
+
+  # Formato de salida (png, jpg, svg, pdf)
+  format: png
+
+  # Directorio de salida para gráficas
+  output_dir: "."
+
+  # Estilo de gráfica
+  style: default  # Opciones: default, seaborn, ggplot, bmh, etc.
+
+# Configuración de cálculos
+calculation:
+  # Precisión numérica (número de decimales)
+  precision: 10
+
+  # Límite de iteraciones para solvers numéricos
+  max_iterations: 1000
+
+  # Tolerancia para convergencia
+  tolerance: 1e-10
+
+  # Usar simplificación automática
+  auto_simplify: true
+
+# Configuración de salida
+output:
+  # Mostrar pasos intermedios
+  show_steps: true
+
+  # Formato de números: "exact" (fracciones) o "decimal"
+  number_format: exact
+
+  # Número de decimales para aproximaciones
+  decimal_places: 6
+
+  # Mostrar verificación de soluciones
+  show_verification: true
+
+  # Generar gráficas automáticamente
+  auto_plot: true
+
+  # Método para abrir gráficas generadas
+  # Opciones:
+  #   - auto: detecta automáticamente (termux-open en Termux, navegador en otros sistemas)
+  #   - termux: usa termux-open (recomendado para Termux)
+  #   - browser: usa el navegador web predeterminado
+  #   - ask: pregunta cada vez cómo abrir
+  plot_open_method: auto
+
+# Configuración de interfaz
+interface:
+  # Idioma: es, en
+  language: es
+
+  # Tema de colores para Rich CLI
+  theme: cyan
+
+  # Mostrar banner al inicio
+  show_banner: true
+
+  # Mostrar guía de conceptos al inicio
+  show_concepts_guide: false
+
+  # Ancho de paneles en caracteres
+  panel_width: 80
+
+# Configuración de logging
+logging:
+  # Nivel: DEBUG, INFO, WARNING, ERROR, CRITICAL
+  level: INFO
+
+  # Guardar logs en archivo
+  save_to_file: true
+
+  # Directorio de logs
+  log_dir: ~/.equation_solver_logs
+
+  # Formato de fecha en logs
+  date_format: "%Y-%m-%d %H:%M:%S"
+
+  # Rotar logs cuando alcancen este tamaño (en MB)
+  max_file_size: 10
+
+  # Número máximo de archivos de log a mantener
+  backup_count: 5
+
+# Configuración de módulos
+modules:
+  # Activar módulos opcionales
+  calculus_enabled: true
+  trigonometry_enabled: true
+  matrices_enabled: true
+  systems_enabled: true
+  functions_enabled: true
+
+# Configuración de caché
+cache:
+  # Habilitar caché de resultados
+  enabled: false
+
+  # Directorio de caché
+  cache_dir: ~/.equation_solver_cache
+
+  # Tiempo de expiración en minutos
+  expiration: 60
+
+# Configuración de seguridad
+security:
+  # Límite de longitud de input (caracteres)
+  max_input_length: 1000
+
+  # Límite de tiempo de ejecución por operación (segundos)
+  execution_timeout: 30
+
+  # Funciones permitidas en sympify
+  allowed_functions:
+    - sin
+    - cos
+    - tan
+    - exp
+    - log
+    - sqrt
+    - abs
+    - asin
+    - acos
+    - atan

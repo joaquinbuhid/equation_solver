@@ -1,0 +1,23 @@
+# Equation Solver v2.1 - Dependencies
+
+# Symbolic Mathematics
+sympy>=1.12
+
+# Numerical Computing
+numpy>=1.24.0
+
+# Plotting and Visualization
+matplotlib>=3.7.0
+
+# Beautiful CLI Interface
+rich>=13.0.0
+
+# Testing Framework
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Configuration Management
+pyyaml>=6.0.1
+
+# Code Quality Tools
+mypy>=1.5.0
